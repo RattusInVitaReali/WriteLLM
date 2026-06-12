@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "writellm"
+version = "0.1.0"
+description = "Windows AI overlay assistant"
+requires-python = ">=3.11"
+dependencies = [
+	"anthropic>=0.25.0",
+	"httpx>=0.28.1",
+	"keyboard>=0.13.5",
+	"pillow>=10.0.0",
+	"psutil>=5.9.0",
+	"pyperclip>=1.8.2",
+	"pywin32>=306",
+	"PyQt6>=6.6.0",
+	"qasync>=0.27.0",
+	"tomli-w>=1.0.0",
+	"uiautomation>=2.0.18",
+	"winrt-runtime>=2.0.0",
+	"winrt-windows.graphics.imaging>=2.0.0",
+	"winrt-windows.media.ocr>=2.0.0",
+	"winrt-windows.storage.streams>=2.0.0",
+	"winsdk>=1.0.0b10",
+]
+
+[project.scripts]
+writellm = "ai_overlay.main:main"
+
+[tool.setuptools]
+include-package-data = true

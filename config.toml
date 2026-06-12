@@ -1,0 +1,17 @@
+provider = "ollama"
+hotkey = "ctrl+shift+space"
+model = "claude-opus-4-5"
+ollama_model = "llava"
+ollama_base_url = "http://localhost:11434"
+max_tokens = 4096
+min_uia_chars = 10000
+max_text_length = 80000
+clipboard_restore_delay_ms = 500
+show_notifications = true
+paste_method = "ctrl_v"
+log_model_payload = true
+prompt_log_file = "model_prompts.log"
+
+# provider = "anthropic"
+# api_key = "sk-ant-..."  # only needed when provider = "anthropic"
+
